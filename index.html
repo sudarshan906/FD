@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Friendship Day ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Pacifico&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+<body>
+
+<!-- ========================= -->
+<!-- Background Music -->
+<!-- ========================= -->
+
+<audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mp3">
+</audio>
+
+<button id="musicBtn">
+    <i class="fa-solid fa-music"></i>
+</button>
+
+<!-- Floating Hearts -->
+<div id="hearts-container"></div>
+
+<!-- Confetti -->
+<div id="confetti-container"></div>
+
+<!-- Stars -->
+<div id="stars"></div>
+
+<!-- ===================================================== -->
+<!-- PAGE 1 -->
+<!-- ===================================================== -->
+
+<section id="page1" class="page active">
+
+<div class="glass-card">
+
+<h1 class="title">
+Happy Friendship Day
+</h1>
+
+<h2 class="friend-name">
+To My Dearest Friend ❤️
+</h2>
+
+<p id="typingText"></p>
+
+<button id="startBtn">
+Explore Memories
+<i class="fa-solid fa-arrow-right"></i>
+</button>
+
+</div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- PAGE 2 -->
+<!-- ===================================================== -->
+
+<section id="page2" class="page">
+
+<h1 class="gallery-title">
+❤️ Our Beautiful Memories ❤️
+</h1>
+
+<div class="carousel">
+
+<button class="prev">
+❮
+</button>
+
+<div class="slides">
+
+<div class="slide active">
+
+<img src="images\img1.jpeg">
+
+<div class="caption">
+The day we spent together, the memories we'll keep forever. ❤️
+</div>
+
+</div>
+
+<div class="slide">
+
+<img src="images\img2.jpg">
+
+<div class="caption">
+Best memories never fade 😊
+</div>
+
+</div>
+
+<div class="slide">
+
+<img src="images\img3.jpg">
+
+<div class="caption">
+Forever grateful for you ❤️
+</div>
+
+</div>
+
+<div class="slide">
+
+<img src="images\img4.jpg">
+
+<div class="caption">
+Adventures together 🌍
+</div>
+
+</div>
+
+<div class="slide">
+
+<img src="images\img5.jpg">
+
+<div class="caption">
+A friendship worth everything 💖
+</div>
+
+</div>
+
+<div class="slide">
+
+<img src="images\img6.jpg">
+
+<div class="caption">
+Friends Forever 🥰
+</div>
+
+</div>
+
+</div>
+
+<button class="next">
+❯
+</button>
+
+</div>
+
+<div class="gallery-buttons">
+
+<button id="thankBtn">
+Next Message ❤️
+</button>
+
+</div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- PAGE 3 -->
+<!-- ===================================================== -->
+
+<section id="page3" class="page">
+
+<canvas id="fireworks"></canvas>
+
+<div id="balloons"></div>
+
+<div id="flowers"></div>
+
+<div class="thank-card">
+
+<h1>
+💌 Thank You
+</h1>
+
+<p>
+
+Life changed. we changed.But Somehow,
+We never Changed with each other..
+
+Thank you for your kindness,
+support,
+care,
+love,
+laughter,
+and every unforgettable memory.
+
+No matter where life takes us,
+our friendship will always remain special.
+
+Happy Friendship Day ❤️
+
+</p>
+
+<h2 class="forever">
+Forever @ANS^2 ❤️
+
+</h2>
+
+<div class="buttons">
+
+<button id="replayBtn">
+
+<i class="fa-solid fa-rotate-right"></i>
+
+Replay
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Mouse Sparkle -->
+<div id="sparkles"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

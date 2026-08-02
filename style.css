@@ -1,0 +1,1020 @@
+/* ===============================
+   GOOGLE FONT
+================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Pacifico&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    overflow:hidden;
+    font-family:'Poppins',sans-serif;
+    background:#000;
+    color:white;
+}
+
+/* ===============================
+      COMMON PAGE
+================================== */
+
+.page{
+    position:absolute;
+    width:100%;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+
+    opacity:0;
+    visibility:hidden;
+    transition:1s;
+}
+
+.page.active{
+    opacity:1;
+    visibility:visible;
+}
+
+/* ===============================
+     ANIMATED BACKGROUND
+================================== */
+
+body{
+
+background:
+linear-gradient(
+-45deg,
+#e298c5,
+#c3c1f1,
+#b6ecd1,
+#ddc7a7);
+
+background-size:400% 400%;
+
+animation:bgAnimation 12s ease infinite;
+
+}
+
+@keyframes bgAnimation{
+
+0%{
+background-position:0% 50%;
+}
+
+50%{
+background-position:100% 50%;
+}
+
+100%{
+background-position:0% 50%;
+}
+
+}
+
+/* ===============================
+        STARS
+================================== */
+
+#stars{
+
+position:fixed;
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+pointer-events:none;
+
+overflow:hidden;
+
+z-index:-2;
+
+}
+
+.star{
+
+position:absolute;
+
+width:3px;
+height:3px;
+
+background:white;
+
+border-radius:50%;
+
+animation:twinkle 3s infinite;
+
+}
+
+@keyframes twinkle{
+
+0%,100%{
+
+opacity:.2;
+transform:scale(1);
+
+}
+
+50%{
+
+opacity:1;
+transform:scale(2);
+
+}
+
+}
+
+/* ===============================
+      GLASS CARD
+================================== */
+
+.glass-card{
+
+width:650px;
+
+padding:60px;
+
+border-radius:30px;
+
+background:rgba(255,255,255,.15);
+
+backdrop-filter:blur(20px);
+
+border:1px solid rgba(255,255,255,.3);
+
+text-align:center;
+
+box-shadow:
+0 15px 50px rgba(0,0,0,.35);
+
+animation:cardAnimation 2s;
+
+}
+
+@keyframes cardAnimation{
+
+from{
+
+opacity:0;
+transform:translateY(60px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+/* ===============================
+          TITLE
+================================== */
+
+.title{
+
+font-size:65px;
+
+font-family:'Pacifico',cursive;
+
+color:white;
+
+text-shadow:
+
+0 0 20px pink,
+0 0 40px hotpink;
+
+margin-bottom:20px;
+
+}
+
+.friend-name{
+
+font-size:32px;
+
+margin-bottom:30px;
+
+}
+
+#typingText{
+
+font-size:22px;
+
+line-height:1.8;
+
+min-height:120px;
+
+}
+
+/* ===============================
+         BUTTONS
+================================== */
+
+button{
+
+padding:16px 42px;
+
+border:none;
+
+border-radius:50px;
+
+cursor:pointer;
+
+font-size:18px;
+
+font-weight:600;
+
+margin-top:30px;
+
+transition:.4s;
+
+background:white;
+
+color:#ff4b8b;
+
+}
+
+button:hover{
+
+transform:translateY(-5px);
+
+box-shadow:
+
+0 15px 35px rgba(255,255,255,.5);
+
+}
+
+#musicBtn{
+
+position:fixed;
+
+right:20px;
+
+top:20px;
+
+width:60px;
+
+height:60px;
+
+border-radius:50%;
+
+font-size:22px;
+
+z-index:999;
+
+}
+
+/* ===============================
+      HEARTS
+================================== */
+
+#hearts-container{
+
+position:fixed;
+
+width:100%;
+
+height:100%;
+
+pointer-events:none;
+
+overflow:hidden;
+
+z-index:-1;
+
+}
+
+.heart{
+
+position:absolute;
+
+color:pink;
+
+font-size:25px;
+
+animation:heartFloat linear forwards;
+
+}
+
+@keyframes heartFloat{
+
+0%{
+
+transform:
+translateY(100vh)
+scale(.5);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:
+translateY(-120px)
+scale(1.5)
+rotate(360deg);
+
+opacity:0;
+
+}
+
+}
+
+/* ===============================
+       CONFETTI
+================================== */
+
+#confetti-container{
+
+position:fixed;
+
+width:100%;
+
+height:100%;
+
+overflow:hidden;
+
+pointer-events:none;
+
+z-index:-1;
+
+}
+
+.confetti{
+
+position:absolute;
+
+width:10px;
+
+height:15px;
+
+animation:confettiFall linear forwards;
+
+}
+
+@keyframes confettiFall{
+
+0%{
+
+transform:
+
+translateY(-50px)
+rotate(0deg);
+
+}
+
+100%{
+
+transform:
+
+translateY(110vh)
+rotate(720deg);
+
+}
+
+}
+
+/* ===============================
+     PAGE 2 GALLERY
+================================== */
+
+#page2{
+
+background:
+
+linear-gradient(
+135deg,
+#141e30,
+#243b55);
+
+}
+
+.gallery-title{
+
+font-size:55px;
+
+margin-bottom:40px;
+
+text-shadow:0 0 20px cyan;
+
+}
+
+.carousel{
+
+display:flex;
+
+align-items:center;
+
+gap:25px;
+
+}
+
+.slides{
+
+width:850px;
+
+height:500px;
+
+position:relative;
+
+overflow:hidden;
+
+border-radius:25px;
+
+box-shadow:
+
+0 20px 50px rgba(0,0,0,.5);
+
+}
+
+.slide{
+
+position:absolute;
+
+width:100%;
+
+height:100%;
+
+opacity:0;
+
+transition:1s;
+
+transform:scale(.9);
+
+}
+
+.slide.active{
+
+opacity:1;
+
+transform:scale(1);
+
+}
+
+.slide img{
+
+width:100%;
+
+height:100%;
+
+object-fit:cover;
+
+border-radius:25px;
+
+}
+
+.caption{
+
+position:absolute;
+
+bottom:0;
+
+width:100%;
+
+padding:20px;
+
+background:rgba(0,0,0,.5);
+
+font-size:22px;
+
+text-align:center;
+
+backdrop-filter:blur(8px);
+
+}
+
+.prev,
+.next{
+
+width:65px;
+
+height:65px;
+
+font-size:28px;
+
+border-radius:50%;
+
+background:white;
+
+color:#ff4081;
+
+}
+/* ==========================================
+   PAGE 3
+========================================== */
+
+#page3{
+    position:relative;
+    background:linear-gradient(135deg,#1e3c72,#2a5298);
+    overflow:hidden;
+}
+
+.thank-card{
+
+    width:800px;
+    max-width:90%;
+
+    padding:50px;
+
+    background:rgba(255,255,255,.15);
+
+    border-radius:30px;
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,.25);
+
+    text-align:center;
+
+    box-shadow:0 20px 50px rgba(0,0,0,.35);
+
+    z-index:10;
+
+}
+
+.thank-card h1{
+
+    font-size:55px;
+    margin-bottom:25px;
+
+}
+
+.thank-card p{
+
+    font-size:22px;
+
+    line-height:2;
+
+    margin-top:20px;
+
+}
+
+.forever{
+
+    margin-top:35px;
+
+    font-size:42px;
+
+    color:#fff;
+
+    animation:glow 2s infinite alternate;
+
+}
+
+@keyframes glow{
+
+from{
+
+text-shadow:
+
+0 0 10px pink,
+0 0 20px pink;
+
+}
+
+to{
+
+text-shadow:
+
+0 0 30px deeppink,
+0 0 60px hotpink,
+0 0 90px red;
+
+}
+
+}
+
+.buttons{
+
+margin-top:35px;
+
+}
+
+/* ==========================================
+    FIREWORKS CANVAS
+========================================== */
+
+#fireworks{
+
+position:absolute;
+
+left:0;
+top:0;
+
+width:100%;
+height:100%;
+
+pointer-events:none;
+
+}
+
+/* ==========================================
+       BALLOONS
+========================================== */
+
+#balloons{
+
+position:absolute;
+
+width:100%;
+height:100%;
+
+overflow:hidden;
+
+pointer-events:none;
+
+}
+
+.balloon{
+
+position:absolute;
+
+bottom:-120px;
+
+width:70px;
+height:90px;
+
+border-radius:50%;
+
+animation:balloonUp linear forwards;
+
+}
+
+.balloon::after{
+
+content:"";
+
+position:absolute;
+
+left:50%;
+
+top:90px;
+
+width:2px;
+height:120px;
+
+background:white;
+
+}
+
+@keyframes balloonUp{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+100%{
+
+transform:translateY(-130vh);
+
+}
+
+}
+
+/* ==========================================
+      FLOWERS
+========================================== */
+
+#flowers{
+
+position:absolute;
+
+width:100%;
+height:100%;
+
+overflow:hidden;
+
+pointer-events:none;
+
+}
+
+.flower{
+
+position:absolute;
+
+font-size:26px;
+
+animation:flowerFall linear forwards;
+
+}
+
+@keyframes flowerFall{
+
+0%{
+
+transform:
+translateY(-100px)
+rotate(0deg);
+
+opacity:1;
+
+}
+
+100%{
+
+transform:
+translateY(120vh)
+rotate(720deg);
+
+opacity:0;
+
+}
+
+}
+
+/* ==========================================
+      SPARKLES
+========================================== */
+
+#sparkles{
+
+position:fixed;
+
+left:0;
+top:0;
+
+width:100%;
+height:100%;
+
+pointer-events:none;
+
+}
+
+.spark{
+
+position:absolute;
+
+width:8px;
+height:8px;
+
+border-radius:50%;
+
+background:white;
+
+animation:spark .8s linear forwards;
+
+}
+
+@keyframes spark{
+
+0%{
+
+opacity:1;
+
+transform:scale(1);
+
+}
+
+100%{
+
+opacity:0;
+
+transform:scale(4);
+
+}
+
+}
+
+/* ==========================================
+      SLIDE ANIMATION
+========================================== */
+
+.slide{
+
+transition:
+
+opacity .8s,
+transform .8s;
+
+}
+
+.slide.active{
+
+transform:scale(1);
+
+opacity:1;
+
+}
+
+.slide:not(.active){
+
+transform:scale(.9);
+
+opacity:0;
+
+}
+
+/* ==========================================
+     BUTTON ANIMATION
+========================================== */
+
+button{
+
+transition:
+
+all .35s ease;
+
+}
+
+button:hover{
+
+transform:
+
+translateY(-5px)
+scale(1.05);
+
+box-shadow:
+
+0 12px 25px rgba(255,255,255,.4);
+
+}
+
+button:active{
+
+transform:scale(.95);
+
+}
+
+/* ==========================================
+      SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar{
+
+width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#ff4d88;
+
+border-radius:10px;
+
+}
+
+/* ==========================================
+      RESPONSIVE
+========================================== */
+
+@media(max-width:992px){
+
+.title{
+
+font-size:45px;
+
+}
+
+.friend-name{
+
+font-size:24px;
+
+}
+
+.glass-card{
+
+width:90%;
+padding:35px;
+
+}
+
+.gallery-title{
+
+font-size:40px;
+
+}
+
+.slides{
+
+width:90vw;
+height:60vw;
+
+}
+
+.thank-card{
+
+padding:30px;
+
+}
+
+.thank-card h1{
+
+font-size:38px;
+
+}
+
+.thank-card p{
+
+font-size:18px;
+
+}
+
+.forever{
+
+font-size:30px;
+
+}
+
+.prev,
+.next{
+
+width:55px;
+height:55px;
+
+font-size:24px;
+
+}
+
+}
+
+@media(max-width:600px){
+
+.title{
+
+font-size:34px;
+
+}
+
+.friend-name{
+
+font-size:20px;
+
+}
+
+#typingText{
+
+font-size:17px;
+
+}
+
+.gallery-title{
+
+font-size:30px;
+
+text-align:center;
+
+}
+
+.caption{
+
+font-size:16px;
+
+}
+
+.thank-card h1{
+
+font-size:28px;
+
+}
+
+.thank-card p{
+
+font-size:16px;
+
+line-height:1.8;
+
+}
+
+.forever{
+
+font-size:24px;
+
+}
+
+button{
+
+padding:13px 25px;
+
+font-size:15px;
+
+}
+
+#musicBtn{
+
+width:50px;
+height:50px;
+
+}
+
+}
